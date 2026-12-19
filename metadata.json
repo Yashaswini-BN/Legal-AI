@@ -1,0 +1,6 @@
+{
+  "name": "Legal AI",
+  "description": "AI-Driven Multilingual Legal Document Analysis System supporting English, Kannada, and Hindi.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
